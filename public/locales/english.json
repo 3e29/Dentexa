@@ -1,0 +1,28 @@
+{
+  "login": {
+    "title": "Login to Dentexa"
+  },
+  "phone": {
+    "label": "Phone Number",
+    "placeholder": "Enter your phone number",
+    "error": {
+      "length": "Phone number must be exactly 9 digits"
+    },
+    "valid": "Valid phone number"
+  },
+  "otp": {
+    "title": "Verify Your Number",
+    "description": "Enter the 6-digit code sent to",
+    "label": "Enter verification code",
+    "error": {
+      "length": "Please enter all 6 digits"
+    }
+  },
+  "button": {
+    "continue": "Continue",
+    "verify": "Verify"
+  },
+  "image": {
+    "placeholder": "Image will be placed here"
+  }
+}
